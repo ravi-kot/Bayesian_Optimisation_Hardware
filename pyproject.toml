@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bayesian-process-optimization"
+version = "0.1.0"
+description = "Sample-efficient optimization of noisy expensive black-box objectives using Gaussian processes."
+requires-python = ">=3.10"
+dependencies = ["numpy>=2.0", "scipy>=1.14", "scikit-learn>=1.5", "pandas>=2.2", "matplotlib>=3.9"]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
